@@ -1,0 +1,19 @@
+# Changes here will be overwritten by Copier
+_commit: 477d618
+_src_path: git@github.com:amaldas-interloid/fastapi-starter-template.git
+access_token_expire_minutes: 30
+db_driver: postgresql+asyncpg
+db_host: localhost
+db_name: team_permissions_public_demo_db
+db_port: 5432
+db_user: postgres
+enable_auth: true
+enable_tenancy: true
+jwt_algorithm: HS256
+package_manager: uv
+package_name: team_permissions_public_demo
+project_description: Public demo to test GitHub team repository permissions
+project_name: FastAPI Starter Template
+project_slug: team-permissions-public-demo
+python_version: '3.12'
+refresh_token_expire_days: 7
